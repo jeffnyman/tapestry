@@ -12,6 +12,8 @@ npm run build      # → dist/
 npm run preview    # serve the build
 ```
 
+Every push to `main` publishes the game to GitHub Pages (https://jeffnyman.github.io/tapestry/) through `.github/workflows/pages.yml`, which can also be run by hand from the Actions tab. It builds with `--base=./`, so the game works from that subfolder (or any other address).
+
 The game opens on the title screen, then room 1. Going through an exit saves your progress in the browser (`src/save.ts`), so coming back the title offers to continue from the start of that room; N twice on the title begins again. `?room=N` skips the title screen and starts on room N (neither loading nor saving progress); one past the last room (`?room=30`) opens the ending. In dev, `&loom=N` gives the room a loom that holds N past selves (pegs by the thread; when they're full, the oldest unravels), to try the limit in any room, and `&keep=N` (or `&keep=none`) changes the quiet limit of six past selves in rooms without a loom. In dev, any room you didn't actually play is filled with a made-up route at the ending, so the full tapestry still shows.
 
 ## Room checks
