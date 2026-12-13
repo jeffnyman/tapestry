@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The wraith's round head and eyes (src/assets/wraith), on a dark plum tile so it shows on light tabs too.
+       The eyes are a little bigger and darker than in the game, to read at 16 px. -->
+  <rect width="64" height="64" rx="14" fill="#3b2a3d"/>
+  <ellipse cx="30" cy="31" rx="23" ry="24" fill="#e6e6e6"/>
+  <ellipse cx="27.5" cy="35" rx="5" ry="7.5" transform="rotate(-10 27.5 35)" fill="#5f5a63"/>
+  <ellipse cx="40.5" cy="35" rx="5" ry="7.5" transform="rotate(12 40.5 35)" fill="#5f5a63"/>
+</svg>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Tapestry</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <style>
+      body { margin: 0; background-color: #000; }
+      .app {
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* The game world is y-up; flipping the canvas lets the code use y-up coordinates. */
+      #app { transform: rotateX(180deg); }
+    </style>
+  </head>
+  <body>
+    <div class="app"><canvas id="app"></canvas></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

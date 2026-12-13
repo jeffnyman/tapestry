@@ -1,0 +1,60 @@
+/* The ~ console. Sizes scale with the game canvas via --ui-scale (set in display.ts). */
+.console {
+  --s: var(--ui-scale, 1);
+  position: fixed;
+  left: 50%;
+  top: calc(50% - 360px * var(--s) + 22px * var(--s));
+  transform: translate(-50%, calc(-6px * var(--s)));
+  box-sizing: border-box;
+  width: min(calc(460px * var(--s)), 90vw);
+  padding: calc(10px * var(--s)) calc(16px * var(--s));
+  background: rgba(21, 17, 12, 0.94);
+  border: 1px solid #4a3b29;
+  box-shadow: 0 0 calc(40px * var(--s)) rgba(0, 0, 0, 0.7);
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #c9cfdb;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.console.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.console-row {
+  display: flex;
+  align-items: baseline;
+  gap: calc(10px * var(--s));
+}
+
+.console-prompt {
+  color: #8a7a62;
+  font-size: calc(20px * var(--s));
+}
+
+.console-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  caret-color: #c9cfdb;
+  font: italic calc(20px * var(--s)) Georgia, 'Times New Roman', serif;
+}
+.console-input::placeholder {
+  color: #5f574b;
+}
+
+.console-reply {
+  margin: calc(6px * var(--s)) 0 0;
+  font-size: calc(14px * var(--s));
+  font-style: italic;
+  color: #a89f90;
+}
+.console-reply:empty {
+  display: none;
+}

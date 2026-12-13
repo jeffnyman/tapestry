@@ -1,0 +1,82 @@
+/* Sizes scale with the game canvas via --ui-scale (set in display.ts). */
+.quote-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 4, 3, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+.quote-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.quote-box {
+  --s: var(--ui-scale, 1);
+  box-sizing: border-box;
+  width: min(calc(720px * var(--s)), 92vw);
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: calc(34px * var(--s)) calc(46px * var(--s)) calc(24px * var(--s));
+  background: rgba(21, 17, 12, 0.96);
+  border: 1px solid #4a3b29;
+  outline: 1px solid #2b241b;
+  outline-offset: calc(-9px * var(--s));
+  box-shadow: 0 0 calc(70px * var(--s)) rgba(0, 0, 0, 0.75);
+  color: #d9d2c5;
+  font-family: Georgia, 'Times New Roman', serif;
+  transform: translateY(calc(8px * var(--s)));
+  transition: transform 0.45s ease;
+}
+.quote-box:focus {
+  outline: 1px solid #2b241b;
+}
+.visible .quote-box {
+  transform: none;
+}
+
+.quote-heading {
+  margin: 0 0 calc(14px * var(--s));
+  text-align: center;
+  font-size: calc(17px * var(--s));
+  font-variant: small-caps;
+  font-weight: normal;
+  letter-spacing: 0.14em;
+  color: #b98a5c;
+}
+
+.quote-text {
+  margin: 0;
+  font-size: calc(21px * var(--s));
+  font-style: italic;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.quote-attribution {
+  margin: calc(16px * var(--s)) 0 0;
+  text-align: right;
+  font-size: calc(15px * var(--s));
+  color: #a89f90;
+}
+.quote-attribution::before {
+  content: '— ';
+}
+
+.quote-continue {
+  margin: calc(22px * var(--s)) 0 0;
+  text-align: center;
+  font-size: calc(11px * var(--s));
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #6f665a;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.ready .quote-continue {
+  opacity: 1;
+}
