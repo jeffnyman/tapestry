@@ -1,9 +1,10 @@
 /**
  * Passages shown in a box when the wraith first enters a room.
  * Move them between rooms freely; at most one per room. Numbers past the last room
- * (there are 18) never show: those passages are waiting for a place.
+ * (there are 29) never show: those passages are waiting for a place.
  *
- * - `heading`: for passages written for Tapestry (shown above the text).
+ * - `heading`: for passages written for Tapestry (shown above the text). None use it now: the four that
+ *   did (Life, Destiny, Fate, Death) were replaced on 2026-12-15 with shorter public-domain quotations.
  * - `attribution`: for quotations from other authors (shown below the text).
  * - Line breaks in `text` are kept (useful for verse).
  */
@@ -24,9 +25,8 @@ export const QUOTES: Quote[] = [
   },
   {
     room: 4,
-    heading: 'Life',
-    text:
-      'You ask as if “life” were a thing. No, my friend, life is a process, not a thing in and of itself. It is in many ways akin to a force moving inexorably along a pattern of continuous action. Although, while process means change, change does not necessarily mean growth; it can also mean decay … or annihilation.',
+    text: 'The mind is its own place, and in itself\nCan make a Heav’n of Hell, a Hell of Heav’n.',
+    attribution: 'John Milton, Paradise Lost',
   },
   {
     room: 7,
@@ -36,9 +36,9 @@ export const QUOTES: Quote[] = [
   },
   {
     room: 10,
-    heading: 'Destiny',
     text:
-      'Destiny is just a term. People like to think their destiny is shaped by their choices. But destiny does not shape you. Destiny is nothing more than a chance combination of environment and circumstances, coupled with the unique abilities of a given person. Those abilities give rise to choices, it is true. What the choices determine, however, is your fate: both the choices you have already made … and the ones you have yet to make.',
+      'Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.',
+    attribution: 'Marcus Aurelius, Meditations (trans. George Long)',
   },
   {
     room: 13,
@@ -53,9 +53,8 @@ export const QUOTES: Quote[] = [
   },
   {
     room: 18,
-    heading: 'Fate',
-    text:
-      'A person’s character is, ultimately, his fate. People move steadily from the womb to the grave. It matters very little where someone enters the world or where they leave it. What matters is the route in between. That route is your fate — but that fate is determined by your character.',
+    text: 'Why, this is hell, nor am I out of it.',
+    attribution: 'Christopher Marlowe, Doctor Faustus',
   },
   {
     room: 22,
@@ -75,8 +74,8 @@ export const QUOTES: Quote[] = [
   },
   {
     room: 29,
-    heading: 'Death',
     text:
-      'I have had long to think about this concept you call “death” and I believe it is in some ways the final truth. Rather, the moment of final truth comes when you humans gaze into that unknown. People seem to know when the masquerade has ended, the posturing and swaggering is done … the party is over, as I believe one of your sayings would have it. With death gazing upon them, every person sees the end of their dreams. All of the “maybes” and “might-have-beens” have run out of time … and the person sits alone with precisely what he has become, no more and no less. That is that person’s fate. You may think of it as the … savings account of the soul at full maturity.',
+      'The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.',
+    attribution: 'Ecclesiastes 1:9',
   },
 ];

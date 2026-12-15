@@ -81,7 +81,7 @@ Thread lengths are in seconds. "Past self" means the loop before; rooms needing 
 | 26 | Loosening | 20 | Chapter 6 begins: Relay with a ferry, plenty of time, and three pegs showing. Plate a opens door 1; plate c on the near bank runs the ferry; plate b across the spike pit (ten tiles, too far to jump) opens the exit. One past self for each, then you ride across, with about 8 s to spare | (none) |
 | 27 | Two Left | 20 | Room 10's lift and shelf, but the lift runs by itself (starts at the top, comes down, rests, carries you up). On the shelf, a heavy plate by the exit door. Two pegs: two past selves ride up and stand on it, exactly as many as the loom holds, then you walk out, with about 10 s to spare | (none) |
 | 28 | Last Echo | 20 | A wide, quiet room with one low step. One peg: one past self holds the plate by the start, and the door at the far end opens. The last time you need your past. About 16 s to spare | (none) |
-| 29 | Release | none | No thread, no pegs, no past selves of its own: an easy walk to the exit over one low step, opened by the Death passage. As you walk, the past selves of every earlier room appear, faint, where they stood when you left that room (or, for a room you didn't play this session, on its plates), and drift into you, the earliest rooms first, each room's arrival a quiet note a step higher than the last. Timed so that walking straight to the door, the last arrive as you reach it. The user's image: "your past selves all coming back to roost in you" | (none) |
+| 29 | Release | none | No thread, no pegs, no past selves of its own: an easy walk to the exit over one low step, opened by Ecclesiastes 1:9 (“no new thing under the sun”). As you walk, the past selves of every earlier room appear, faint, where they stood when you left that room (or, for a room you didn't play this session, on its plates), and drift into you, the earliest rooms first, each room's arrival a quiet note a step higher than the last. Timed so that walking straight to the door, the last arrive as you reach it. The user's image: "your past selves all coming back to roost in you" | (none) |
 
 Rooms 14 and 15 expect the player to make the mistake first; the room is about noticing it.
 
@@ -107,7 +107,7 @@ That's 29 rooms, all built. The ending follows whichever room is last, with one 
 
 ### Passages (decided)
 
-Spaced roughly evenly through the rooms, not tied to chapters: rooms 1, 4, 7, 10, 13, 16 and 18 kept the places they had in the old levels, then Anne Rice at 22 (Switch), Eliot's "Hell is oneself" at 25 (Many, the end of the hardest chapter), the second MacAvoy at 27 (Two Left), and "Death" at 29 (Release), just before the ending. All are in place.
+Spaced roughly evenly through the rooms, not tied to chapters: rooms 1, 4, 7, 10, 13, 16 and 18 kept the places they had in the old levels, then Anne Rice at 22 (Switch), Eliot's "Hell is oneself" at 25 (Many, the end of the hardest chapter), the second MacAvoy at 27 (Two Left), and Ecclesiastes at 29 (Release), just before the ending. All are in place. On 2026-12-15 the user's own four passages (Life, Destiny, Fate, Death), the longest in the game, were replaced with short public-domain quotations: Milton's "The mind is its own place" at 4, Marcus Aurelius's river of time (George Long's 1862 translation) at 10, Marlowe's "Why, this is hell, nor am I out of it" at 18, and Ecclesiastes 1:9 at 29. The ending's loom line, the user's own and the source of the title, stays.
 
 ## Gems (twenty-six built)
 
